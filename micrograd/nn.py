@@ -12,14 +12,24 @@ class Module:
 
 class Neuron(Module):
 
-    def __init__(self, nin, nonlin=True):
+    def __init__(self, nin, nonlin=True, activation='relu', alpha=0.01):
         self.w = [Value(random.uniform(-1,1)) for _ in range(nin)]
         self.b = Value(0)
         self.nonlin = nonlin
+        self.activation = activation
+        self.alpha = alpha
 
     def __call__(self, x):
         act = sum((wi*xi for wi,xi in zip(self.w, x)), self.b)
-        return act.relu() if self.nonlin else act
+        if not self.nonlin:
+            return act
+        if self.activation == 'relu':
+            return act.relu()
+        if self.activation == 'leaky_relu':
+            return act.leaky_relu(self.alpha)
+        if self.activation == 'tanh':
+            return act.tanh()
+        raise ValueError(f"unknown activation: {self.activation}")
 
     def parameters(self):
         return self.w + [self.b]
@@ -44,9 +54,9 @@ class Layer(Module):
 
 class MLP(Module):
 
-    def __init__(self, nin, nouts):
+    def __init__(self, nin, nouts, **kwargs):
         sz = [nin] + nouts
-        self.layers = [Layer(sz[i], sz[i+1], nonlin=i!=len(nouts)-1) for i in range(len(nouts))]
+        self.layers = [Layer(sz[i], sz[i+1], nonlin=i!=len(nouts)-1, **kwargs) for i in range(len(nouts))]
 
     def __call__(self, x):
         for layer in self.layers:

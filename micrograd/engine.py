@@ -1,3 +1,5 @@
+import math
+
 
 class Value:
     """ stores a single scalar value and its gradient """
@@ -49,6 +51,31 @@ class Value:
             self.grad += (out.data > 0) * out.grad
         out._backward = _backward
 
+        return out
+
+    def leaky_relu(self, alpha=0.01):
+        out = Value(
+            self.data if self.data > 0 else alpha * self.data,
+            (self,),
+            'LeakyReLU'
+        )
+
+        def _backward():
+            self.grad += (
+                1 if self.data > 0 else alpha
+            ) * out.grad
+
+        out._backward = _backward
+        return out
+
+    def tanh(self):
+        t = math.tanh(self.data)
+        out = Value(t, (self,), 'tanh')
+
+        def _backward():
+            self.grad += (1 - t**2) * out.grad
+
+        out._backward = _backward
         return out
 
     def backward(self):
