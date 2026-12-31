@@ -1,0 +1,18 @@
+arch=linear seed=0 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2628 time=13.94s
+arch=linear seed=1 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2627 time=14.58s
+arch=linear seed=2 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2628 time=13.94s
+arch=linear seed=3 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2626 time=13.85s
+arch=linear seed=4 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2624 time=13.42s
+done linear in 70.0s
+arch=narrow seed=0 train_acc=0.866 val_acc=0.863 test_acc=0.870 loss=0.2664 time=16.12s
+arch=narrow seed=1 train_acc=0.859 val_acc=0.887 test_acc=0.880 loss=0.2604 time=15.67s
+arch=narrow seed=2 train_acc=0.881 val_acc=0.887 test_acc=0.920 loss=0.2189 time=15.24s
+arch=narrow seed=3 train_acc=0.863 val_acc=0.863 test_acc=0.860 loss=0.2402 time=16.21s
+arch=narrow seed=4 train_acc=0.903 val_acc=0.912 test_acc=0.890 loss=0.2641 time=16.56s
+done narrow in 80.4s
+arch=medium seed=0 train_acc=0.884 val_acc=0.887 test_acc=0.910 loss=0.2216 time=32.37s
+arch=medium seed=1 train_acc=0.963 val_acc=0.950 test_acc=0.980 loss=0.0999 time=38.20s
+arch=medium seed=2 train_acc=0.863 val_acc=0.887 test_acc=0.860 loss=0.2335 time=34.47s
+arch=medium seed=3 train_acc=0.975 val_acc=0.950 test_acc=0.980 loss=0.0971 time=33.59s
+arch=medium seed=4 train_acc=0.897 val_acc=0.912 test_acc=0.900 loss=0.2067 time=34.84s
+done medium in 175.8s

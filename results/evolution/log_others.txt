@@ -1,0 +1,24 @@
+epoch 0: train_acc=0.206 val_acc=0.175 val_loss=1.0951
+epoch 50: train_acc=0.847 val_acc=0.838 val_loss=0.2921 test_acc=0.840 test_loss=0.2907 elapsed=5.1s
+epoch 200: train_acc=0.859 val_acc=0.887 val_loss=0.2633 test_acc=0.880 test_loss=0.2627 elapsed=28.9s
+epoch 500: train_acc=0.863 val_acc=0.887 val_loss=0.2612 test_acc=0.880 test_loss=0.2607 elapsed=81.8s
+epoch 1000: train_acc=0.859 val_acc=0.887 val_loss=0.2613 test_acc=0.880 test_loss=0.2607 elapsed=162.4s
+epoch 2000: train_acc=0.859 val_acc=0.887 val_loss=0.2613 test_acc=0.880 test_loss=0.2607 elapsed=329.5s
+epoch 0: train_acc=0.212 val_acc=0.188 val_loss=0.7065
+epoch 50: train_acc=0.863 val_acc=0.850 val_loss=0.2615 test_acc=0.880 test_loss=0.2644 elapsed=8.7s
+epoch 200: train_acc=0.859 val_acc=0.887 val_loss=0.2634 test_acc=0.880 test_loss=0.2604 elapsed=37.5s
+epoch 500: train_acc=0.866 val_acc=0.887 val_loss=0.2642 test_acc=0.870 test_loss=0.2602 elapsed=92.3s
+epoch 1000: train_acc=0.866 val_acc=0.887 val_loss=0.2644 test_acc=0.870 test_loss=0.2601 elapsed=186.6s
+epoch 2000: train_acc=0.859 val_acc=0.887 val_loss=0.2618 test_acc=0.880 test_loss=0.2606 elapsed=368.2s
+epoch 0: train_acc=0.841 val_acc=0.850 val_loss=0.3738
+epoch 50: train_acc=0.881 val_acc=0.900 val_loss=0.2176 test_acc=0.890 test_loss=0.2222 elapsed=20.2s
+epoch 200: train_acc=0.963 val_acc=0.950 val_loss=0.1123 test_acc=0.980 test_loss=0.0999 elapsed=81.7s
+epoch 500: train_acc=0.994 val_acc=0.975 val_loss=0.0457 test_acc=0.990 test_loss=0.0288 elapsed=205.9s
+epoch 1000: train_acc=0.997 val_acc=1.000 val_loss=0.0240 test_acc=0.990 test_loss=0.0161 elapsed=391.2s
+epoch 2000: train_acc=1.000 val_acc=1.000 val_loss=0.0109 test_acc=0.990 test_loss=0.0137 elapsed=673.3s
+epoch 0: train_acc=0.847 val_acc=0.838 val_loss=0.5204
+epoch 50: train_acc=0.922 val_acc=0.938 val_loss=0.1749 test_acc=0.940 test_loss=0.1733 elapsed=37.8s
+epoch 200: train_acc=0.997 val_acc=1.000 val_loss=0.0209 test_acc=0.990 test_loss=0.0206 elapsed=152.9s
+epoch 500: train_acc=1.000 val_acc=1.000 val_loss=0.0078 test_acc=0.990 test_loss=0.0105 elapsed=389.4s
+epoch 1000: train_acc=1.000 val_acc=1.000 val_loss=0.0027 test_acc=0.990 test_loss=0.0079 elapsed=790.6s
+epoch 2000: train_acc=1.000 val_acc=1.000 val_loss=0.0009 test_acc=0.990 test_loss=0.0093 elapsed=1607.3s

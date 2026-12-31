@@ -1,0 +1,50 @@
+8x8x1 n= 20 seed=0 train_acc=1.000 val_acc=0.812 test_acc=0.795 test_loss=1.1877 elapsed=12.2s
+8x8x1 n= 20 seed=1 train_acc=1.000 val_acc=0.963 test_acc=0.960 test_loss=0.1282 elapsed=13.0s
+8x8x1 n= 20 seed=2 train_acc=1.000 val_acc=0.887 test_acc=0.930 test_loss=0.2036 elapsed=15.3s
+8x8x1 n= 20 seed=3 train_acc=1.000 val_acc=0.988 test_acc=0.957 test_loss=0.1455 elapsed=13.5s
+8x8x1 n= 20 seed=4 train_acc=1.000 val_acc=0.863 test_acc=0.832 test_loss=1.2343 elapsed=11.8s
+8x8x1 n= 50 seed=0 train_acc=1.000 val_acc=0.975 test_acc=0.960 test_loss=0.1150 elapsed=31.4s
+8x8x1 n= 50 seed=1 train_acc=1.000 val_acc=0.938 test_acc=0.977 test_loss=0.0688 elapsed=32.7s
+8x8x1 n= 50 seed=2 train_acc=1.000 val_acc=0.988 test_acc=0.983 test_loss=0.0462 elapsed=30.1s
+8x8x1 n= 50 seed=3 train_acc=1.000 val_acc=0.975 test_acc=0.979 test_loss=0.0711 elapsed=29.9s
+8x8x1 n= 50 seed=4 train_acc=1.000 val_acc=0.950 test_acc=0.971 test_loss=0.0849 elapsed=34.4s
+8x8x1 n=100 seed=0 train_acc=1.000 val_acc=0.975 test_acc=0.972 test_loss=0.1371 elapsed=78.1s
+8x8x1 n=100 seed=1 train_acc=1.000 val_acc=0.963 test_acc=0.982 test_loss=0.0622 elapsed=62.0s
+8x8x1 n=100 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.983 test_loss=0.0491 elapsed=63.0s
+8x8x1 n=100 seed=3 train_acc=1.000 val_acc=0.988 test_acc=0.988 test_loss=0.0322 elapsed=59.9s
+8x8x1 n=100 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.986 test_loss=0.0465 elapsed=63.1s
+8x8x1 n=200 seed=0 train_acc=1.000 val_acc=0.988 test_acc=0.988 test_loss=0.0358 elapsed=141.1s
+8x8x1 n=200 seed=1 train_acc=1.000 val_acc=0.988 test_acc=0.984 test_loss=0.0543 elapsed=117.2s
+8x8x1 n=200 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.985 test_loss=0.0443 elapsed=114.9s
+8x8x1 n=200 seed=3 train_acc=1.000 val_acc=1.000 test_acc=0.983 test_loss=0.0531 elapsed=112.5s
+8x8x1 n=200 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.990 test_loss=0.0303 elapsed=107.7s
+8x8x1 n=320 seed=0 train_acc=1.000 val_acc=1.000 test_acc=0.983 test_loss=0.0607 elapsed=191.2s
+8x8x1 n=320 seed=1 train_acc=1.000 val_acc=1.000 test_acc=0.990 test_loss=0.0356 elapsed=204.4s
+8x8x1 n=320 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.988 test_loss=0.0393 elapsed=194.4s
+8x8x1 n=320 seed=3 train_acc=1.000 val_acc=1.000 test_acc=0.990 test_loss=0.0370 elapsed=191.2s
+8x8x1 n=320 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.989 test_loss=0.0406 elapsed=194.9s
+8x1 n= 20 seed=0 train_acc=0.950 val_acc=0.800 test_acc=0.787 test_loss=0.6324 elapsed=3.3s
+8x1 n= 20 seed=1 train_acc=1.000 val_acc=0.950 test_acc=0.953 test_loss=0.1261 elapsed=3.1s
+8x1 n= 20 seed=2 train_acc=0.800 val_acc=0.850 test_acc=0.853 test_loss=0.3227 elapsed=3.6s
+8x1 n= 20 seed=3 train_acc=1.000 val_acc=0.938 test_acc=0.929 test_loss=0.2028 elapsed=3.1s
+8x1 n= 20 seed=4 train_acc=1.000 val_acc=0.838 test_acc=0.823 test_loss=1.2992 elapsed=2.7s
+8x1 n= 50 seed=0 train_acc=0.920 val_acc=0.900 test_acc=0.874 test_loss=0.2696 elapsed=9.3s
+8x1 n= 50 seed=1 train_acc=1.000 val_acc=0.938 test_acc=0.969 test_loss=0.0785 elapsed=8.3s
+8x1 n= 50 seed=2 train_acc=0.820 val_acc=0.887 test_acc=0.881 test_loss=0.2514 elapsed=8.0s
+8x1 n= 50 seed=3 train_acc=1.000 val_acc=0.950 test_acc=0.966 test_loss=0.0886 elapsed=8.6s
+8x1 n= 50 seed=4 train_acc=1.000 val_acc=0.912 test_acc=0.938 test_loss=0.1704 elapsed=8.7s
+8x1 n=100 seed=0 train_acc=0.930 val_acc=0.875 test_acc=0.886 test_loss=0.2838 elapsed=18.3s
+8x1 n=100 seed=1 train_acc=1.000 val_acc=0.975 test_acc=0.984 test_loss=0.0489 elapsed=19.3s
+8x1 n=100 seed=2 train_acc=0.870 val_acc=0.887 test_acc=0.887 test_loss=0.2349 elapsed=19.1s
+8x1 n=100 seed=3 train_acc=1.000 val_acc=0.988 test_acc=0.983 test_loss=0.0444 elapsed=17.7s
+8x1 n=100 seed=4 train_acc=1.000 val_acc=0.975 test_acc=0.986 test_loss=0.0506 elapsed=17.5s
+8x1 n=200 seed=0 train_acc=0.905 val_acc=0.875 test_acc=0.891 test_loss=0.2393 elapsed=36.7s
+8x1 n=200 seed=1 train_acc=1.000 val_acc=1.000 test_acc=0.985 test_loss=0.0368 elapsed=38.1s
+8x1 n=200 seed=2 train_acc=0.880 val_acc=0.887 test_acc=0.882 test_loss=0.2371 elapsed=36.3s
+8x1 n=200 seed=3 train_acc=1.000 val_acc=1.000 test_acc=0.985 test_loss=0.0444 elapsed=32.8s
+8x1 n=200 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.988 test_loss=0.0328 elapsed=32.8s
+8x1 n=320 seed=0 train_acc=0.991 val_acc=1.000 test_acc=0.984 test_loss=0.0466 elapsed=51.6s
+8x1 n=320 seed=1 train_acc=0.997 val_acc=1.000 test_acc=0.989 test_loss=0.0318 elapsed=49.6s
+8x1 n=320 seed=2 train_acc=0.878 val_acc=0.887 test_acc=0.888 test_loss=0.2326 elapsed=50.0s
+8x1 n=320 seed=3 train_acc=0.997 val_acc=1.000 test_acc=0.989 test_loss=0.0315 elapsed=51.7s
+8x1 n=320 seed=4 train_acc=0.994 val_acc=1.000 test_acc=0.987 test_loss=0.0325 elapsed=47.5s

@@ -1,0 +1,12 @@
+arch=deep seed=0 train_acc=0.997 val_acc=1.000 test_acc=0.990 loss=0.0253 time=135.32s
+arch=deep seed=1 train_acc=0.997 val_acc=1.000 test_acc=0.990 loss=0.0206 time=132.69s
+arch=deep seed=2 train_acc=0.994 val_acc=1.000 test_acc=0.990 loss=0.0153 time=128.33s
+arch=deep seed=3 train_acc=0.997 val_acc=1.000 test_acc=0.990 loss=0.0167 time=133.41s
+arch=deep seed=4 train_acc=0.997 val_acc=1.000 test_acc=0.990 loss=0.0179 time=118.65s
+done deep in 656.2s
+arch=wide seed=0 train_acc=0.978 val_acc=0.975 test_acc=0.990 loss=0.0824 time=186.14s
+arch=wide seed=1 train_acc=0.981 val_acc=0.975 test_acc=0.990 loss=0.0714 time=183.72s
+arch=wide seed=2 train_acc=0.978 val_acc=0.975 test_acc=0.990 loss=0.0702 time=181.61s
+arch=wide seed=3 train_acc=0.981 val_acc=0.975 test_acc=0.990 loss=0.0715 time=185.54s
+arch=wide seed=4 train_acc=0.981 val_acc=0.975 test_acc=0.990 loss=0.0545 time=185.53s
+done wide in 931.5s

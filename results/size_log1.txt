@@ -1,0 +1,25 @@
+32x1 n= 20 seed=0 train_acc=1.000 val_acc=0.825 test_acc=0.805 test_loss=1.5221 elapsed=15.3s
+32x1 n= 20 seed=1 train_acc=1.000 val_acc=0.912 test_acc=0.922 test_loss=0.2531 elapsed=17.6s
+32x1 n= 20 seed=2 train_acc=1.000 val_acc=0.900 test_acc=0.936 test_loss=0.1711 elapsed=17.2s
+32x1 n= 20 seed=3 train_acc=1.000 val_acc=0.963 test_acc=0.940 test_loss=0.1673 elapsed=15.3s
+32x1 n= 20 seed=4 train_acc=1.000 val_acc=0.863 test_acc=0.839 test_loss=0.8419 elapsed=15.3s
+32x1 n= 50 seed=0 train_acc=1.000 val_acc=0.975 test_acc=0.967 test_loss=0.0870 elapsed=41.3s
+32x1 n= 50 seed=1 train_acc=1.000 val_acc=0.938 test_acc=0.971 test_loss=0.0737 elapsed=38.0s
+32x1 n= 50 seed=2 train_acc=1.000 val_acc=0.975 test_acc=0.983 test_loss=0.0510 elapsed=39.0s
+32x1 n= 50 seed=3 train_acc=1.000 val_acc=0.950 test_acc=0.973 test_loss=0.0720 elapsed=42.4s
+32x1 n= 50 seed=4 train_acc=1.000 val_acc=0.950 test_acc=0.958 test_loss=0.1070 elapsed=56.3s
+32x1 n=100 seed=0 train_acc=1.000 val_acc=0.975 test_acc=0.976 test_loss=0.0609 elapsed=74.7s
+32x1 n=100 seed=1 train_acc=1.000 val_acc=0.975 test_acc=0.982 test_loss=0.0500 elapsed=81.0s
+32x1 n=100 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.983 test_loss=0.0420 elapsed=78.6s
+32x1 n=100 seed=3 train_acc=1.000 val_acc=0.975 test_acc=0.984 test_loss=0.0378 elapsed=97.8s
+32x1 n=100 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.988 test_loss=0.0385 elapsed=81.8s
+32x1 n=200 seed=0 train_acc=1.000 val_acc=0.988 test_acc=0.987 test_loss=0.0343 elapsed=154.3s
+32x1 n=200 seed=1 train_acc=1.000 val_acc=1.000 test_acc=0.986 test_loss=0.0363 elapsed=147.2s
+32x1 n=200 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.983 test_loss=0.0356 elapsed=138.8s
+32x1 n=200 seed=3 train_acc=1.000 val_acc=1.000 test_acc=0.986 test_loss=0.0381 elapsed=145.6s
+32x1 n=200 seed=4 train_acc=1.000 val_acc=1.000 test_acc=0.990 test_loss=0.0288 elapsed=152.3s
+32x1 n=320 seed=0 train_acc=0.997 val_acc=1.000 test_acc=0.990 test_loss=0.0285 elapsed=241.8s
+32x1 n=320 seed=1 train_acc=1.000 val_acc=1.000 test_acc=0.989 test_loss=0.0302 elapsed=237.6s
+32x1 n=320 seed=2 train_acc=1.000 val_acc=1.000 test_acc=0.989 test_loss=0.0298 elapsed=251.3s
+32x1 n=320 seed=3 train_acc=0.997 val_acc=1.000 test_acc=0.988 test_loss=0.0311 elapsed=260.2s
+32x1 n=320 seed=4 train_acc=0.997 val_acc=1.000 test_acc=0.989 test_loss=0.0296 elapsed=229.5s

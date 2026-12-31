@@ -1,0 +1,10 @@
+medium 0 test_acc 0.93 test_loss 0.1767
+medium 1 test_acc 0.98 test_loss 0.0596
+medium 2 test_acc 0.91 test_loss 0.2036
+medium 3 test_acc 0.98 test_loss 0.0642
+medium 4 test_acc 0.94 test_loss 0.1516
+deep 0 test_acc 1.0 test_loss 0.0125
+deep 1 test_acc 1.0 test_loss 0.0056
+deep 2 test_acc 1.0 test_loss 0.004
+deep 3 test_acc 1.0 test_loss 0.0042
+deep 4 test_acc 1.0 test_loss 0.0053
